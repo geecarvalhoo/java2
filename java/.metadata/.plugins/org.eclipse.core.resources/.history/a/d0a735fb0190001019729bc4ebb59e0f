@@ -1,0 +1,22 @@
+package primeiroProjeto;
+
+import java.util.Scanner;
+
+public class whileExercícios {
+
+	public static void main(String[] args) {
+		Scanner scanner = new Scanner(System.in);
+
+		   int contador = 1;
+	        while (contador <= 5) {
+	            System.out.println(+ contador);
+	            contador++;
+	}
+	        int c = 0;
+	        while (c <= 10) {
+	            System.out.println(c);
+	            c += 2;
+	}
+} 
+}
+

@@ -1,0 +1,20 @@
+package encapsulamento;
+
+public class pessoaP {
+
+	public static void main(String[] args) {
+	
+	pessoa p1= new pessoa();
+		
+		p1.nome = "joana";
+		p1.idade = -5;
+		
+		System.out.println(p1.nome+" tem "+p1.idade+" anos ");
+		
+		
+	}
+
+
+	}
+
+
